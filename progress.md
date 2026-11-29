@@ -40,6 +40,11 @@ This is a not very detailed record on what happened in each course meeting. Ther
 
 * **Nov 11**: Explanation of Hurwitz numbers [some note](2026-11-10-hurwitz-clarifications.pdf), cohomological field theory and Hodge bundles. 
 
+* **Nov 16**: Examples of cohomological field theories, r-spin curves.
+
+* **Nov 23**: Spin curves and GW theory as CohFt [note](2026-11-21-cosection-localization-r-spin-and-gw-cohfts.pdf)
+
+* **Nov 25**: Givental's group action on cohomological field theories (translation and rotation) [note](2026-11-21-givental-action.pdf).
 
 ### References
   *   [HM] Harris-Morrison, *Moduli of Curves*
