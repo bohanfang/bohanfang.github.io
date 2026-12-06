@@ -42,9 +42,11 @@ This is a not very detailed record on what happened in each course meeting. Ther
 
 * **Nov 16**: Examples of cohomological field theories, r-spin curves.
 
-* **Nov 23**: Spin curves and GW theory as CohFt [note](2026-11-21-cosection-localization-r-spin-and-gw-cohfts.pdf)
+* **Nov 23**: Spin curves and GW theory as CohFt. [note](2026-11-21-cosection-localization-r-spin-and-gw-cohfts.pdf)
 
-* **Nov 25**: Givental's group action on cohomological field theories (translation and rotation) [note](2026-11-21-givental-action.pdf).
+* **Nov 25**: Givental's group action on cohomological field theories (translation and rotation). [note](2026-11-21-givental-action.pdf)
+
+* **Nov 30**: Givental's group action, semisimple Frobenius algebra and CohFT, statement of Teleman's classification. [note](2026-11-30-teleman-hodge-and-shifted-3-spin)
 
 ### References
   *   [HM] Harris-Morrison, *Moduli of Curves*
